@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<script type="module" src="script/main.js"></script>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constructor de Árbol de Expresiones</title>
+    <link rel="stylesheet" href="./script/styles.css">
+    <link rel="icon" type="arb" href="./arb.png">
+</head>
+
+
+<body>
+    <div class="container">
+        <h1>Árbol De Expresiones</h1>
+
+        <!-- Opción 1: Construir árbol desde expresión -->
+         
+        <div class="input-container">
+            <h2>Opción 1: Construir árbol desde expresión</h2>
+            <input type="text" id="expression" placeholder="Ingresa una expresión">
+            <button onclick="buildTreeFromExpression()">Construir Árbol</button>
+        </div>
+
+        <!-- Opción 2: Construir árbol paso a paso -->
+        <div class="input-container">
+            <h2>Opción 2: Construir árbol paso a paso</h2>
+            <input type="text" id="node-value" placeholder="Valor del nodo">
+            <button onclick="startBuildingTree()">Nodo Raíz</button>
+            <div style="margin-top: 10px;">
+                <button onclick="addLeft()">Agregar Izquierda</button>
+                <button onclick="addRight()">Agregar Derecha</button>
+                <button onclick="moveUp()">Subir</button>
+                <button onclick="moveDown('left')">Bajar a Izquierda</button>
+                <button onclick="moveDown('right')">Bajar a Derecha</button>
+            </div>
+        </div>
+
+        <!-- Contenedor para mostrar el nodo actual -->
+        <div id="current-node"></div>
+
+        <!-- Contenedor para mostrar la expresión y el resultado -->
+        <div id="expression-output" style="margin-bottom: 20px;">
+            <h3>Expresión:</h3>
+            <p id="inorder-result"></p>
+            <h3>Resultado:</h3>
+            <p id="expression-result"></p>
+            </div>
+
+        </div>
+
+        <!-- Botón para limpiar todo -->
+        <div style="text-align: center; margin-top: 20px;">
+            <button onclick="clearAll()" style="background-color: #dc3545;">Limpiar Todo</button>
+           <button id="btn-calcular">
+    Calcular Árbol
+</button>
+
+</button>
+
+            
+        </div>
+
+        <!-- Contenedor para dibujar el árbol -->
+        <div id="tree-container"></div>
+    </div>
+
+    <!-- Script principal -->
+    <script type="module" src="./script/main.js"></script>
+
+</body>
+
+</html>

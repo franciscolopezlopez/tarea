@@ -1,0 +1,213 @@
+
+/* =========================
+   ESTILO GENERAL
+========================= */
+
+body {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+
+.container {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+    width: 95%;
+    max-width: 1400px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+h1, h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.input-container {
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* =========================
+   BOTONES GENERALES
+========================= */
+
+button {
+    padding: 12px 28px;
+    margin: 10px;
+    border: none;
+    background-color: #6f42c1;
+    color: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #563d7c;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+/* =========================
+   BOTONES ESPECÍFICOS
+========================= */
+
+.btn-limpiar {
+    background-color: #dc2626;
+}
+
+.btn-limpiar:hover {
+    background-color: #991b1b;
+}
+
+.btn-regresar {
+    background-color: #16a34a;
+}
+
+.btn-regresar:hover {
+    background-color: #166534;
+}
+
+/* =========================
+   RESULTADOS
+========================= */
+
+.output-container {
+    margin-top: 20px;
+}
+
+.output-container p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* =========================
+   CONTENEDOR DEL ÁRBOL
+========================= */
+
+#tree-container {
+    width: 95%;
+    height: 600px;          /* Altura fija para que aparezca el scroll */
+    margin: 30px auto;
+    overflow: auto;         /* Activa scroll horizontal y vertical */
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    background-color: #f8f9fa;
+}
+
+
+
+/* =========================
+   SVG DEL ÁRBOL
+========================= */
+
+svg {
+    display: block;
+    width: 2000px;   /* Hazlo grande para forzar scroll */
+    height: 600px;
+}
+
+
+
+/* =========================
+   NODOS Y TEXTO DEL ÁRBOL
+========================= */
+
+circle {
+    fill: #226bc5;   /* Verde moderno */
+    stroke: #141d53;
+    stroke-width: 2px;
+}
+
+text {
+    fill: white;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* =========================
+   INFORMACIÓN DE RECORRIDO
+========================= */
+
+#current-node {
+    margin: 15px 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#inorder-traversal {
+    text-align: left;
+    border-top: 1px solid #ccc;
+    padding-top: 15px;
+}
+
+#inorder-traversal button {
+    background-color: #dc3545;
+}
+
+#inorder-traversal button:hover {
+    background-color: #c82333;
+}
+
+/* =========================
+   MENÚ
+========================= */
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-button {
+    padding: 18px;
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-style: italic;
+    transition: 0.3s;
+}
+
+.menu-button:hover {
+    background-color: #0f172a;
+}
